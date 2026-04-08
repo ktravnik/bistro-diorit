@@ -307,8 +307,8 @@
       border-radius: 4px;
     }
 
-    .onas-card:first-child { margin-top: 2rem; }
-    .onas-card:last-child { margin-top: -2rem; }
+    .onas-card:nth-child(odd) { margin-top: 2rem; }
+    .onas-card:nth-child(even) { margin-top: -2rem; }
 
     .onas-card-num {
       font-family: 'Playfair Display', serif;
@@ -369,7 +369,7 @@
       font-style: italic;
     }
 
-    .menu-items { display: grid; grid-template-columns: 1fr 1fr; gap: 0; }
+    .menu-items { display: grid; grid-template-columns: 1fr 1fr; gap: 0 3rem; }
 
     .menu-item {
       display: flex;
@@ -688,8 +688,8 @@
 
       .onas-grid { grid-template-columns: 1fr; gap: 3rem; }
       .onas-visual { display: grid; grid-template-columns: 1fr 1fr; }
-      .onas-card:first-child { margin-top: 0; }
-      .onas-card:last-child { margin-top: 0; }
+      .onas-card:nth-child(odd) { margin-top: 0; }
+      .onas-card:nth-child(even) { margin-top: 0; }
 
       .menu-items { grid-template-columns: 1fr; }
 
